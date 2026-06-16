@@ -1,0 +1,151 @@
+:root {
+  --background: #ffffff;
+  --foreground: #333333;
+  --primary: #0056b3;
+  --border: #cccccc;
+  --error: #cc0000;
+  --success: #008000;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+header {
+  border-bottom: 2px solid var(--primary);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+
+h1 {
+  font-size: 24px;
+  color: var(--primary);
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666666;
+}
+
+.card {
+  border: 1px solid var(--border);
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.file-drop-area {
+  border: 1px solid var(--border);
+  background-color: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.file-drop-area.drag-active {
+  background-color: #e6f2ff;
+  border-color: var(--primary);
+}
+
+.file-input {
+  display: none;
+}
+
+.icon {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: var(--primary);
+  color: #ffffff;
+  border: 1px solid #004494;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: center;
+}
+
+.btn:hover {
+  background-color: #004494;
+}
+
+.btn:disabled {
+  background-color: #999999;
+  border-color: #888888;
+  cursor: not-allowed;
+}
+
+.collections-list {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.collection-item {
+  border: 1px solid var(--border);
+  padding: 10px;
+  margin-bottom: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+.collection-name {
+  font-weight: bold;
+}
+
+.alert {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid;
+}
+
+.alert-error {
+  background-color: #ffe6e6;
+  border-color: var(--error);
+  color: var(--error);
+}
+
+.alert-success {
+  background-color: #e6ffe6;
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.file-status {
+  margin-top: 5px;
+  font-size: 12px;
+  color: var(--success);
+}
+
+.loader {
+  display: inline-block;
+}
